@@ -5,7 +5,7 @@
 ##  Key Features
 
 *   **Smart Farming Advisor:** Optimized crop and fertilizer recommendations using ML (Random Forest).
-*   **Disease Detection:** Instant plant disease identification using Computer Vision (ResNet9) with Gemini-powered cure suggestions.
+*   **Disease Detection:**Instant plant disease identification using Computer Vision (ResNet9) with Gemini-powered cure suggestions.
 *   **Price Prediction:** Market price forecasting using localized historical data (XGBoost).
 *   **Direct Marketplace:** Connecting farmers directly to buyers to eliminate middlemen.
 *   **Networking:** A community platform for farmers to share knowledge.
