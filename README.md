@@ -1,6 +1,6 @@
 # Krishi Sahayogi (कृषि सहयोगी)
 
-**Krishi Sahayogi** is a comprehensive AI-powered agricultural platform designed to empower Nepali farmers. It bridges the gap between traditional farming and modern technology by providing real-time data, expert advice, and direct market access.
+**Krishi Sahayogi** is a comprehensive AI-powered agricultural platform designed to empower Nepali farmers which bridges the gap between traditional farming and modern technology by providing real-time data, expert advice, and direct market access.
 
 ##  Key Features
 
